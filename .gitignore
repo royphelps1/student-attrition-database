@@ -1,0 +1,24 @@
+# macOS system files
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Oracle and SQL Loader output
+*.log
+*.bad
+*.dsc
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example

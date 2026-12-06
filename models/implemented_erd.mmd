@@ -1,0 +1,35 @@
+erDiagram
+    ACADEMIC_PROGRAM ||--o{ STUDENT : has
+    STUDENT_OUTCOME ||--o{ STUDENT : classifies
+    PARENT_QUALIFICATION |o--o{ STUDENT : mother
+    PARENT_QUALIFICATION |o--o{ STUDENT : father
+    STUDENT ||--o{ ACADEMIC_PERFORMANCE : has
+
+    ACADEMIC_PROGRAM {
+        int program_id PK
+        string program_name
+    }
+    STUDENT_OUTCOME {
+        int outcome_id PK
+        string outcome_description
+    }
+    PARENT_QUALIFICATION {
+        int qualification_id PK
+        string qualification_description
+        int completed_degree
+    }
+    STUDENT {
+        int student_id PK
+        int program_id FK
+        int outcome_id FK
+        int mother_qualification_id FK
+        int father_qualification_id FK
+        int age_at_enrollment
+        int marital_status
+    }
+    ACADEMIC_PERFORMANCE {
+        int student_id PK,FK
+        int semester_number PK
+        decimal average_grade
+        int units_approved
+    }
