@@ -223,8 +223,3 @@ Additional attribution is available in
 - [Database Validation](sql/project_validation.sql)
 - [Technical Report](docs/report.pdf)
 
-## Project Background
-
-Developed as an applied relational database project
-for graduate-level database management studies at
-Drexel University.
